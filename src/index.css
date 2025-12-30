@@ -1,0 +1,87 @@
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: cursive;
+}
+
+#cards{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    float: left;
+    margin: 20px;
+    background-color: gray;
+    color: white;
+    padding-bottom: 20px;
+}
+
+#image{
+    width: 200px;
+    height: 200px;
+    margin: 20px;
+}
+
+#container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 10px;
+    margin: 20px;
+}
+
+#heading{
+    text-align: center;
+    font-size: 35px;
+    margin-top: 10px;
+    color: white;
+    background-color: purple;
+}
+#hotelCards,#foodCards,#movieCards,#productCards{
+    width: 350px;
+    height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-image: linear-gradient(lightyellow,peachpuff,lightblue);
+    box-shadow: 0px 0px 10px gray;
+    margin-bottom: 20px;
+    cursor: pointer;
+}
+
+#hotelCards:hover,#foodCards:hover,#movieCards:hover,#productCards:hover{
+    transform: scale(1.1);
+
+}
+
+#img{
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    margin: 10px 0px 10px 0px;
+    transition: all 2000ms;
+}
+
+#para,#loc{
+    font-size: 20px;
+    font-size: bold;
+}
+
+ul li,ol li{
+    list-style-type: none;
+}
+
+#img:hover{
+    transform: rotate(360deg);
+    border-radius: 50%;
+}
+
+
+/*📌*/
